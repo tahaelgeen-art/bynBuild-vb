@@ -1,0 +1,8 @@
+{
+  "appId": "com.tawasal.app",
+  "appName": "تواصل",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
